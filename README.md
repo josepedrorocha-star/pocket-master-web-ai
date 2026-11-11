@@ -14,10 +14,10 @@ Corre no browser, sem instalar nada · USB e Bluetooth · gratuito · <b>não of
 ---
 
 Features
-🤖 AI tone creator — type the band, the song and your guitar; the AI builds a preset using only the pedal's models and parameters, explained step by step (Gemini, Groq, Claude, OpenAI with your key, or copy the request to any AI).
+🤖 AI tone creator — type the band, the song and your guitar or bass; the AI builds a preset using only the pedal's models and parameters, explained step by step (Gemini, Groq, Claude, OpenAI with your key, or copy the request to any AI).
 
 
-🎛️ Full editor — 9 blocks, chain order, preset volume, undo/redo, A/B compare, live changes on the pedal.
+🎛️ Full editor — visual signal chain with the 9 blocks (click a block to edit it, one tap to turn it on/off), chain order, preset volume, undo/redo, A/B compare, live changes on the pedal.
 
 🔌 USB and Bluetooth — read, save (with name), rename, copy, import/export .prst, master volume and settings.
 
@@ -42,7 +42,9 @@ Open https://josepedrorocha-star.github.io/pocket-master-web-ai/ in Chrome or Ed
 
 Connect the pedal by USB (press Connect) or Bluetooth.
 
-Make a Backup (top bar) before saving anything.
+Make a Backup (⋮ menu, top right) before saving anything.
+
+Use the side menu to switch areas (Presets, Create with AI, Pedal, Tuner, IRs and NAM, Drums, Looper, Play along with music). Drag its edge to make it wider or narrower.
 
 Requires Web MIDI (SysEx) / Web Bluetooth — not Safari or iPhone/iPad. Tested with firmware 1.3.3.
 
@@ -66,8 +68,8 @@ Licence
 
 | | |
 |---|---|
-| 🤖 **Criar timbre com IA** | Escreves a banda, a música e a tua guitarra, e a IA cria um preset só com os modelos e parâmetros da pedaleira, explicado passo a passo. Funciona com Gemini, Groq, Claude ou OpenAI (com a tua chave) ou copiando o pedido para qualquer IA. |
-| 🎛️ **Editor completo** | Os 9 blocos (NR, FX1, DRV, AMP, IR, EQ, FX2, DLY, RVB), ordem da cadeia, volume do preset, desfazer/refazer e comparação A/B. Alterações em tempo real na pedaleira. |
+| 🤖 **Criar timbre com IA** | Escreves a banda, a música e a tua guitarra **ou baixo**, e a IA cria um preset só com os modelos e parâmetros da pedaleira, explicado passo a passo. Funciona com Gemini, Groq, Claude ou OpenAI (com a tua chave) ou copiando o pedido para qualquer IA. |
+| 🎛️ **Editor completo** | Cadeia de sinal visual com os 9 blocos (NR, FX1, DRV, AMP, IR, EQ, FX2, DLY, RVB): carregas num bloco para o editar e ligas/desligas com um toque; ordem da cadeia, volume do preset, desfazer/refazer e comparação A/B. Alterações em tempo real na pedaleira. |
 | 🔌 **Pedaleira por USB e Bluetooth** | Ler os presets, gravar (com nome), mudar o nome, copiar, importar/exportar `.prst`, volume geral e definições. |
 | 💾 **Backup total** | Os 50 presets e as definições num ZIP; restaurar; repor de fábrica com backup obrigatório antes. |
 | 🔊 **IRs do utilizador** | Enviar um WAV para User IR 1–5, ouvir antes de enviar e guardar numa biblioteca. |
@@ -89,8 +91,9 @@ Licence
 ## Como usar
 
 1. Abre **<https://josepedrorocha-star.github.io/pocket-master-web-ai/>** no **Chrome** ou no **Edge** (computador ou Android).
-2. **USB:** liga a pedaleira com o cabo e carrega em **Conectar**. **Bluetooth:** escolhe Bluetooth e emparelha.
-3. Antes de gravar alguma coisa, faz um **Backup** (botão no topo).
+2. **USB:** liga a pedaleira com o cabo e carrega em **Pedaleira desligada** (no topo) ou em **Conectar**. **Bluetooth:** escolhe Bluetooth e emparelha.
+3. Antes de gravar alguma coisa, faz um **Backup** (menu **⋮** no canto superior direito).
+4. Usa o **menu lateral** para mudar de área (Presets, Criar com IA, Pedaleira, Afinador, IRs e NAM, Bateria, Looper, Tocar com música). Podes alargá-lo ou encolhê-lo arrastando a borda.
 
 **Requisitos:** Chrome ou Edge recentes (Web MIDI com SysEx e Web Bluetooth). Não funciona no Safari nem em iPhone/iPad. Fecha a app oficial e outros editores enquanto usas esta.
 Testado com o firmware **1.3.3**.

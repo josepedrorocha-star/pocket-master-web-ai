@@ -15,8 +15,8 @@ Runs in the browser, nothing to install · USB and Bluetooth · free · <b>unoff
 
 ## Features
 
-- 🤖 **AI tone creator** — type the band, the song and your guitar; the AI builds a preset using only the pedal's models and parameters, explained step by step (Gemini, Groq, Claude, OpenAI with your key, or copy the request to any AI).
-- 🎛️ **Full editor** — 9 blocks, chain order, preset volume, undo/redo, A/B compare, live changes on the pedal.
+- 🤖 **AI tone creator** — type the band, the song and your guitar **or bass**; the AI builds a preset using only the pedal's models and parameters, explained step by step (Gemini, Groq, Claude, OpenAI with your key, or copy the request to any AI).
+- 🎛️ **Full editor** — visual signal chain with the 9 blocks (click a block to edit it, one tap to turn it on/off), chain order, preset volume, undo/redo, A/B compare, live changes on the pedal.
 - 🔌 **USB and Bluetooth** — read, save (with name), rename, copy, import/export `.prst`, master volume and settings.
 - 💾 **Full backup** — all 50 presets + settings in a ZIP; restore; factory reset with mandatory backup first.
 - 🔊 **User IRs** — send a WAV to User IR 1–5, preview it and keep a library.
@@ -30,7 +30,8 @@ Runs in the browser, nothing to install · USB and Bluetooth · free · <b>unoff
 
 1. Open **<https://josepedrorocha-star.github.io/pocket-master-web-ai/>** in **Chrome** or **Edge** (desktop or Android).
 2. Connect the pedal by **USB** (press **Connect**) or **Bluetooth**.
-3. Make a **Backup** (top bar) before saving anything.
+3. Make a **Backup** (**⋮** menu, top right) before saving anything.
+4. Use the **side menu** to switch areas (Presets, Create with AI, Pedal, Tuner, IRs and NAM, Drums, Looper, Play along with music). Drag its edge to make it wider or narrower.
 
 Requires Web MIDI (SysEx) / Web Bluetooth — not Safari or iPhone/iPad. Tested with firmware **1.3.3**.
 
