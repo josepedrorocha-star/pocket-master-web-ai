@@ -13,7 +13,33 @@ Corre no browser, sem instalar nada · USB e Bluetooth · gratuito · <b>não of
 
 ---
 
+## 🆕 New in version 1.2: bass tones 🎸
+
+> **The AI now creates tones for electric bass too!**
+> In **Create with AI**, pick your bass in the **Bass** group — Precision, Jazz Bass, PJ, Music Man, active 5/6-string or short scale — type the band and the song, and the AI recreates the **bass sound** of that recording.
+
+- Uses the pedal's own bass models: **A BassVT** (Ampeg SVT type), **Voks Bass**, **Bass Drive** (with clean Blend) and **Bass EQ**.
+- Adapts the tone to **your bass** (pickups, passive or active) and explains how to play it (fingers, pick or slap).
+- Bass tones go into the **Bass** category with their own icon, and the suggestion tells you which pickup to use (bridge, both or neck).
+
+<p align="center"><img src="docs/img/08_bass_en.png" alt="Create a bass tone" width="820"></p>
+
+## 🆕 Novo na versão 1.2: timbres para baixo 🎸
+
+> **Agora a IA também cria timbres para baixo elétrico!**
+> Em **Criar com IA**, escolhe o teu baixo no grupo **Baixo** — Precision, Jazz Bass, PJ, Music Man, ativo de 5/6 cordas ou escala curta — escreve a banda e a música, e a IA recria o **som do baixo** dessa gravação.
+
+- Usa os modelos próprios para baixo da pedaleira: **A BassVT** (tipo Ampeg SVT), **Voks Bass**, **Bass Drive** (com Blend do som limpo) e **Bass EQ**.
+- Adapta o timbre ao **teu baixo** (captadores, passivo ou ativo) e explica como tocar (dedos, palheta ou slap).
+- Os timbres de baixo ficam na categoria **Baixo**, com ícone próprio, e a sugestão diz que captador usar (ponte, os dois ou braço).
+
+<p align="center"><img src="docs/img/08_baixo.png" alt="Criar timbre para baixo" width="820"></p>
+
+---
+
 Features
+🎸 **NEW: AI bass tones** — pick your bass and the AI recreates the song's bass sound with the pedal's bass models (A BassVT, Voks Bass, Bass Drive, Bass EQ).
+
 🤖 AI tone creator — type the band, the song and your guitar or bass; the AI builds a preset using only the pedal's models and parameters, explained step by step (Gemini, Groq, Claude, OpenAI with your key, or copy the request to any AI).
 
 
@@ -68,6 +94,7 @@ Licence
 
 | | |
 |---|---|
+| 🎸 **NOVO: timbres para baixo** | Escolhe o teu baixo e a IA recria o som do baixo da música com os modelos de baixo da pedaleira (A BassVT, Voks Bass, Bass Drive, Bass EQ). |
 | 🤖 **Criar timbre com IA** | Escreves a banda, a música e a tua guitarra **ou baixo**, e a IA cria um preset só com os modelos e parâmetros da pedaleira, explicado passo a passo. Funciona com Gemini, Groq, Claude ou OpenAI (com a tua chave) ou copiando o pedido para qualquer IA. |
 | 🎛️ **Editor completo** | Cadeia de sinal visual com os 9 blocos (NR, FX1, DRV, AMP, IR, EQ, FX2, DLY, RVB): carregas num bloco para o editar e ligas/desligas com um toque; ordem da cadeia, volume do preset, desfazer/refazer e comparação A/B. Alterações em tempo real na pedaleira. |
 | 🔌 **Pedaleira por USB e Bluetooth** | Ler os presets, gravar (com nome), mudar o nome, copiar, importar/exportar `.prst`, volume geral e definições. |
@@ -87,6 +114,7 @@ Licence
 | ![App](docs/img/01_app.png) | ![Criar timbre](docs/img/02_criar_timbre.png) |
 | ![Modo palco](docs/img/03_modo_palco.png) | ![IRs e NAM](docs/img/04_irs_nam.png) |
 | ![Tema claro](docs/img/06_tema_claro.png) | <img src="docs/img/05_telemovel.png" width="260" alt="Telemóvel"> |
+| ![Timbre para baixo](docs/img/08_baixo.png) | ![English](docs/img/07_english.png) |
 
 ## Como usar
 
