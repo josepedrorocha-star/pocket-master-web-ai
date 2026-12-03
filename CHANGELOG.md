@@ -1,5 +1,9 @@
 # Novidades / Changelog
 
+## v1.5.10 — 03-12-2026 — texto do controlador MIDI corrigido
+
+- **Controlador MIDI › secção 2**: o texto dizia que a app tinha de estar aberta enquanto tocas, o que já não é verdade desde o botão **"Enviar para o Chocolate"** (v1.5.5). Agora explica as duas maneiras: com a app aberta (qualquer controlador MIDI) ou sem computador, gravando a configuração no Chocolate. Corrigido em português e em inglês.
+
 ## v1.5.9 — 03-12-2026 — revisão geral e proteção dos dados
 
 - **Presets mais seguros** (versão de desenvolvimento V98): se o navegador ficar sem espaço, a app avisa em vez de deixar de gravar em silêncio. Se os presets guardados estiverem estragados, a app guarda uma cópia à parte antes de abrir os de exemplo (antes eram substituídos).
