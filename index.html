@@ -1064,7 +1064,7 @@ html.light .ck-sw .ft-in option,html.light .ck-row .ft-in option{background:#fff
             </section>
             <section class="ft bg-slate-900 border border-slate-700 rounded-2xl p-4 sm:p-6 space-y-3">
                 <h3 class="ck-h"><span class="ck-n">2</span> O que faz cada botão (ponte)</h3>
-                <p class="ck-p">Para cada botão: carrega em «Aprender» e pisa o botão no controlador. Depois escolhe a ação na pedaleira. Serve para qualquer controlador MIDI, mas a app tem de estar aberta enquanto tocas.</p>
+                <p class="ck-p">Para cada botão: carrega em «Aprender» e pisa o botão no controlador. Depois escolhe a ação na pedaleira. Com a app aberta, serve para qualquer controlador MIDI. Para tocar sem computador, carrega em «Enviar para o Chocolate»: a configuração fica gravada no Chocolate e ele funciona ligado diretamente à pedaleira (as ações que só existem na app precisam dela aberta).</p>
                 <div id="ckMap" class="space-y-2"></div>
                 <div class="flex flex-wrap gap-2">
                     <button type="button" class="ft-btn" onclick="ckAddRow()"><i class="fa-solid fa-plus"></i> Juntar botão</button>
@@ -1192,7 +1192,7 @@ html.light .ck-sw .ft-in option,html.light .ck-row .ft-in option{background:#fff
     <script>
     /* ===== LIGAÇÕES PÚBLICAS (mudar só aqui) ===== */
     const APP_INFO = {
-      version: 'v1.5.9',
+      version: 'v1.5.10',
       repo: 'https://github.com/josepedrorocha-star/pocket-master-web-ai',
       sponsors: '',         /* depois de o GitHub aprovar: 'https://github.com/sponsors/josepedrorocha-star' */
       paypal: 'https://www.paypal.com/paypalme/jprochapt'   /* vazio = botão escondido */
@@ -3270,7 +3270,7 @@ const I18N_EN = {
   'Ligar o controlador': 'Connect the controller', 'Liga o controlador por USB (no Chocolate Plus: modo U) e carrega em Procurar. Liga também a pedaleira, na área Pedaleira.': 'Plug the controller in over USB (Chocolate Plus: U mode) and press Search. Also connect the pedal, in the Pedal area.',
   'Entrada (o que o controlador envia)': 'Input (what the controller sends)', 'Saída (só para configurar)': 'Output (only to configure it)', 'Procurar': 'Search',
   'Última mensagem:': 'Last message:', 'Ao ligar o afinador pelo controlador, abrir também o afinador da app': 'When the controller turns on the tuner, also open the app tuner', 'Ligar por Bluetooth': 'Connect via Bluetooth', 'Ritmo': 'Rhythm', 'Ligar sozinho quando a app abre': 'Connect by itself when the app opens', 'Passar à pedaleira as mensagens sem ação (MIDI thru)': 'Pass messages with no action on to the pedal (MIDI thru)',
-  'O que faz cada botão (ponte)': 'What each button does (bridge)', 'Para cada botão: carrega em «Aprender» e pisa o botão no controlador. Depois escolhe a ação na pedaleira. Serve para qualquer controlador MIDI, mas a app tem de estar aberta enquanto tocas.': 'For each button: press “Learn” and step on the button on the controller. Then choose the action on the pedal. It works with any MIDI controller, but the app must stay open while you play.',
+  'O que faz cada botão (ponte)': 'What each button does (bridge)', 'Para cada botão: carrega em «Aprender» e pisa o botão no controlador. Depois escolhe a ação na pedaleira. Com a app aberta, serve para qualquer controlador MIDI. Para tocar sem computador, carrega em «Enviar para o Chocolate»: a configuração fica gravada no Chocolate e ele funciona ligado diretamente à pedaleira (as ações que só existem na app precisam dela aberta).': 'For each button: press “Learn” and step on the button on the controller. Then choose the action on the pedal. With the app open, it works with any MIDI controller. To play without a computer, press “Send to the Chocolate”: the setup is saved in the Chocolate and it works plugged straight into the pedal (actions that only exist in the app need it open).',
   'Aprender': 'Learn', 'Cancelar': 'Cancel', 'ao carregar': 'on press', 'a cada toque': 'on every press', 'Quando reage': 'When it reacts', 'Nome do botão': 'Button name', 'Ação na pedaleira': 'Action on the pedal', 'Experimentar esta ação': 'Try this action', 'Tirar este botão': 'Remove this button',
   'Juntar botão': 'Add button', 'Repor sugestão': 'Reset to suggestion', 'Número do CC (0–127)': 'CC number (0–127)',
   'Nada': 'Nothing', 'Preset anterior': 'Previous preset', 'Preset seguinte': 'Next preset', 'Ir para o preset…': 'Go to preset…', 'Setlist: anterior': 'Setlist: previous', 'Setlist: seguinte': 'Setlist: next',
