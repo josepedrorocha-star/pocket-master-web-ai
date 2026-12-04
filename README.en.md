@@ -7,6 +7,7 @@ Runs in the browser, nothing to install · USB and Bluetooth · free · <b>unoff
 <p align="center">
   <a href="https://josepedrorocha-star.github.io/pocket-master-web-ai/"><b>▶ Open the app</b></a> ·
   <a href="docs/manual/manual-pocket-master-web-ai-en.pdf"><b>📖 Manual (PDF)</b></a> ·
+  <a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><b>🎬 Video</b></a> ·
   <a href="README.md">Português</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/josepedrorocha-star/pocket-master-web-ai/issues">Report a problem</a>
@@ -15,6 +16,14 @@ Runs in the browser, nothing to install · USB and Bluetooth · free · <b>unoff
 > The app has a **PT / EN** switch in the top-right corner. The changelog is in Portuguese.
 
 ---
+
+## 🎬 Video: full guide
+
+See everything the app does in under 6 minutes: connecting, the editor, AI tones, the foot controller with no computer, tuner, IRs, drums, looper and stage mode. English, with subtitles.
+
+<p align="center"><a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><img src="docs/img/video-youtube.jpg" alt="Watch the video on YouTube" width="820"></a></p>
+
+<p align="center"><a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><b>▶ Watch on YouTube</b></a> · <a href="https://www.youtube.com/@blueprintriff">Blueprint &amp; Riff channel</a></p>
 
 ## 🆕 New in version 1.5: foot controller 🦶
 

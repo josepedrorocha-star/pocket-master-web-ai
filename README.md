@@ -7,12 +7,21 @@ Corre no browser, sem instalar nada · USB e Bluetooth · gratuito · <b>não of
 <p align="center">
   <a href="https://josepedrorocha-star.github.io/pocket-master-web-ai/"><b>▶ Abrir a app</b></a> ·
   <a href="docs/manual/manual-pocket-master-web-ai-pt.pdf"><b>📖 Manual (PDF)</b></a> ·
+  <a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><b>🎬 Vídeo</b></a> ·
   <a href="README.en.md">English</a> ·
   <a href="CHANGELOG.md">Novidades</a> ·
   <a href="https://github.com/josepedrorocha-star/pocket-master-web-ai/issues">Reportar um problema</a>
 </p>
 
 ---
+
+## 🎬 Vídeo: guia completo
+
+Vê tudo o que a app faz em menos de 6 minutos: ligação, editor, timbres com IA, controlador de pé sem computador, afinador, IRs, bateria, looper e modo palco. Em inglês, com legendas.
+
+<p align="center"><a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><img src="docs/img/video-youtube.jpg" alt="Ver o vídeo no YouTube" width="820"></a></p>
+
+<p align="center"><a href="https://www.youtube.com/watch?v=Gt-acps31jQ"><b>▶ Ver no YouTube</b></a> · <a href="https://www.youtube.com/@blueprintriff">Canal Blueprint &amp; Riff</a></p>
 
 ## 🆕 Novo na versão 1.5: controlador de pé 🦶
 
